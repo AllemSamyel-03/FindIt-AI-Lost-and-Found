@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+      <rect width="600" height="420" fill="#f1f5f9"/>
+      <rect x="115" y="68" width="370" height="225" rx="14" fill="#1e293b" stroke="#0f172a" stroke-width="4"/>
+      <rect x="132" y="85" width="336" height="190" rx="6" fill="#0f172a"/>
+      <circle cx="300" cy="180" r="34" fill="#334155"/>
+      <text x="300" y="186" text-anchor="middle" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="16" font-weight="bold">DELL</text>
+      <polygon points="85,295 515,295 545,332 55,332" fill="#334155" stroke="#1e293b" stroke-width="3"/>
+      <rect x="255" y="308" width="90" height="16" rx="4" fill="#475569"/>
+      <polygon points="415,105 432,128 398,128" fill="#38bdf8"/>
+      <polygon points="428,112 442,128 414,128" fill="#0284c7"/>
+      <text x="300" y="382" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="14">Demo Item: Black Dell XPS 13 Laptop</text>
+    </svg>

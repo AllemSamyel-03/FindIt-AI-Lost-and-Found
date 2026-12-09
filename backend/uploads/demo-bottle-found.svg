@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+      <rect width="600" height="420" fill="#f0f9ff"/>
+      <rect x="268" y="72" width="64" height="30" rx="8" fill="#1e293b"/>
+      <rect x="240" y="102" width="120" height="232" rx="24" fill="#3b82f6" stroke="#1d4ed8" stroke-width="4"/>
+      <rect x="256" y="165" width="88" height="46" rx="8" fill="#93c5fd" opacity="0.4"/>
+      <text x="300" y="382" text-anchor="middle" fill="#0369a1" font-family="Arial, sans-serif" font-size="14">Demo Found Item: Blue Water Flask (Cafeteria)</text>
+    </svg>

@@ -1,0 +1,11 @@
+node_modules/
+.env
+backend/.env
+backend/database/*.db
+backend/database/*.db-shm
+backend/database/*.db-wal
+backend/uploads/*
+!backend/uploads/.gitkeep
+!backend/uploads/demo-*
+frontend/dist/
+.DS_Store

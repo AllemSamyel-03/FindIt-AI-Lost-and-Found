@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+      <rect width="600" height="420" fill="#eef2ff"/>
+      <rect x="125" y="80" width="350" height="215" rx="14" fill="#1e293b" stroke="#0f172a" stroke-width="4"/>
+      <rect x="140" y="96" width="320" height="182" rx="6" fill="#111827"/>
+      <circle cx="300" cy="186" r="30" fill="#334155"/>
+      <text x="300" y="192" text-anchor="middle" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="15" font-weight="bold">DELL</text>
+      <polygon points="95,297 505,297 535,332 65,332" fill="#475569"/>
+      <rect x="258" y="308" width="84" height="15" rx="4" fill="#64748b"/>
+      <text x="300" y="382" text-anchor="middle" fill="#4338ca" font-family="Arial, sans-serif" font-size="14">Demo Found Item: Black Laptop (Library)</text>
+    </svg>
